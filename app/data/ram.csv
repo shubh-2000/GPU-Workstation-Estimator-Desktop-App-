@@ -1,0 +1,11 @@
+MemType,Capacity_GB,RAMPrice_INR,Tier,Category
+UDIMM,32,8000,Low,Consumer
+UDIMM,64,15000,Entry,Consumer
+UDIMM,128,32000,Mid,Consumer
+UDIMM,256,70000,High,Consumer
+RDIMM_ECC,128,85000,Entry,Server/Workstation
+RDIMM_ECC,256,160000,Mid,Server/Workstation
+RDIMM_ECC,512,320000,Mid,Server/Workstation
+RDIMM_ECC,1024,680000,High,Server/Workstation
+RDIMM_ECC,2048,1350000,High,Server/Workstation
+RDIMM_ECC,4096,2800000,High,Server/Workstation

@@ -1,0 +1,26 @@
+---
+- hosts: gpu_hosts
+  become: yes
+  tasks:
+    - name: Install Docker engine
+      apt:
+        name: docker.io
+        state: present
+        update_cache: yes
+    - name: Ensure docker service
+      service:
+        name: docker
+        state: started
+        enabled: yes
+    - name: Run JupyterLab container
+      community.docker.docker_container:
+        name: renter1
+        image: nvcr.io/nvidia/pytorch:24.06-py3
+        detach: yes
+        recreate: yes
+        state: started
+        published_ports:
+          - "8888:8888"
+        env:
+          JUPYTER_TOKEN: "change-me"
+        command: bash -lc "pip install jupyterlab && jupyter lab --ip=0.0.0.0 --no-browser --NotebookApp.token=$JUPYTER_TOKEN"

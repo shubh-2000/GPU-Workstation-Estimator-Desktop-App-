@@ -1,0 +1,21 @@
+PSUModel,Tier,Category,Capacity_W,EstPrice_INR
+Corsair RM650x,Entry,ATX-Desktop,650,10000
+Corsair RM750x,Entry,ATX-Desktop,750,12000
+Corsair RM850x,Mid,ATX-Desktop,850,14000
+Corsair RM1000x,Mid,ATX-Desktop,1000,18000
+Corsair HX1200,High,ATX-Desktop,1200,24000
+Corsair HX1500i,High,ATX-Desktop,1500,32000
+ASUS ROG Thor 1200P2,High,ATX-Desktop,1200,30000
+ASUS ROG Loki SFX-L 850,Mid,SFX,850,19000
+Seasonic Focus GX-850,Mid,ATX-Desktop,850,15000
+Seasonic Prime TX-1000,High,ATX-Desktop,1000,27000
+Seasonic Prime PX-1300,High,ATX-Desktop,1300,32000
+SuperFlower Leadex 1600,High,ATX-Desktop,1600,36000
+SuperFlower Leadex 2000W,High,ATX-Desktop,2000,65000
+Cooler Master V850,Mid,ATX-Desktop,850,14000
+Cooler Master M2000,High,ATX-Desktop,2000,60000
+EVGA SuperNOVA 1000 G6,Mid,ATX-Desktop,1000,20000
+EVGA SuperNOVA 1300 G2,High,ATX-Desktop,1300,26000
+SilverStone SX1000,High,SFX,1000,28000
+be quiet! Dark Power 13 1000W,High,ATX-Desktop,1000,27000
+Thermaltake Toughpower GF3 1650W,High,ATX-Desktop,1650,42000

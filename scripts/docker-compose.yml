@@ -1,0 +1,11 @@
+services:
+  jupyterhub:
+    image: jupyterhub/jupyterhub:4.1
+    container_name: jhub
+    restart: unless-stopped
+    ports: ["8000:8000"]
+    volumes:
+      - ./jhub:/srv/jupyterhub
+      - /var/run/docker.sock:/var/run/docker.sock
+    environment:
+      - DOCKER_SPAWN_IMAGE=nvcr.io/nvidia/pytorch:24.06-py3
